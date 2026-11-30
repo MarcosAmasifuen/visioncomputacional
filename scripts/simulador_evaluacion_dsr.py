@@ -21,7 +21,7 @@ from data.transforms import get_val_transforms
 
 
 # =====================================================================
-# 1. MOTOR DE LECTURA DE VIDEOS (Basado en la captura de tu disco duro)
+# 1. MOTOR DE LECTURA DE VIDEOS
 # =====================================================================
 class LectorVideosCCTV(Dataset):
     def __init__(self, root_dir, seq_length=5, transform=None):
